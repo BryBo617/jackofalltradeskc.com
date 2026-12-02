@@ -4,14 +4,14 @@
 }
 
 .about-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-direction: column;
   gap: 4rem;
   align-items: center;
 }
 
 .about-img {
-  width: 600px;
+  width: 550px;
 }
 
 .about-text .section-badge {
@@ -38,6 +38,49 @@
   font-size: 1rem;
   line-height: 1.8;
   margin: 0 0 1rem;
+  display: flex;
+  flex-direction: row;
+}
+
+.about-body-left {
+  margin: 0;
+}
+.about-body-right {
+  margin: 0;
+}
+
+.about-social-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+  color: #94a3b8;
+}
+
+.about-social-lead {
+  font-size: 0.85rem;
+  margin-right: 0.25rem;
+}
+
+.social-link {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  transition: color 0.2s;
+}
+
+.social-link svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  color: #f59e0b;
 }
 
 .about-stats {

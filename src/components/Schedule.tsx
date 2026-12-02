@@ -11,8 +11,9 @@ export default function Schedule() {
           <span className="section-badge">Book Online</span>
           <h2 className="section-title">Schedule a Free Estimate</h2>
           <p className="section-subtitle">
-            Fill out the form below and we&apos;ll get back to you within one
-            business day to confirm your appointment.
+            Tell us what needs to be completed and when. We&apos;ll respond
+            within one business day to discuss your estimate and protect your
+            listing or closing timeline.
           </p>
         </div>
         <div className="schedule-form-wrapper">
@@ -22,7 +23,7 @@ export default function Schedule() {
               <h3>Request Received!</h3>
               <p>
                 Thank you! We&apos;ll reach out within one business day to
-                confirm your free estimate.
+                confirm your free estimate and understand your deadline.
               </p>
               <button className="btn-submit" onClick={() => reset()}>
                 Submit Another Request
@@ -141,7 +142,7 @@ export default function Schedule() {
                   id="notes"
                   name="notes"
                   rows={4}
-                  placeholder="Describe the work you need, any photos you can share, timeline, etc."
+                  placeholder="Describe the punch list, inspection items, deadline, and any photos you can share."
                 />
               </div>
 
@@ -152,7 +153,7 @@ export default function Schedule() {
                     id="realtorReferral"
                     name="realtorReferral"
                   />
-                  I was referred by a realtor
+                  I am a realtor or was referred by one
                 </label>
               </div>
 
