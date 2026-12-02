@@ -9,11 +9,11 @@ export default function Hero() {
     <section className="hero" id="home">
       <div className="hero-overlay" />
       <div className="hero-content">
-        <p className="hero-tagline">Kansas City's Trusted Handyman</p>
+        <p className="hero-tagline">Kansas City's Listing &amp; Closing Handyman</p>
         <img src="./logo.png" alt="logo" width={500} />
         <p className="hero-subtitle">
-          Professional handyman services for home sellers and homeowners.
-          Trusted by Kansas City's top realtors to get homes market-ready.
+          Helping Kansas City homeowners and realtors complete punch lists,
+          prepare for inspections, and protect listing and closing timelines.
         </p>
         <div className="hero-actions">
           <button className="btn-primary" onClick={() => scrollTo('schedule')}>

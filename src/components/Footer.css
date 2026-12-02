@@ -27,7 +27,8 @@
   font-size: 1.2rem;
 }
 
-.footer-tagline {
+.footer-tagline,
+.footer-tagline a {
   color: #64748b;
   font-size: 0.9rem;
   margin: 0;
@@ -37,4 +38,32 @@
   color: #334155;
   font-size: 0.8rem;
   margin: 0;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.footer-social-link svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus-visible {
+  color: #f59e0b;
 }
